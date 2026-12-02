@@ -1,0 +1,10 @@
+Discrete Mathematics
+Introduction to Programming
+Computer Networks
+Database Systems
+Object-Oriented Programming
+Web Development
+Software Engineering
+Data Structures and Algorithms
+Operating Systems
+Capstone Project
